@@ -1,0 +1,37 @@
+name: fitness_app_3
+description: A modern fitness tracking app built with Flutter.
+publish_to: 'none' # Remove this line if you wish to publish to pub.dev
+
+version: 1.0.0+1
+
+environment:
+  sdk: ">=3.0.0 <4.0.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+  fl_chart: ^0.69.0
+  percent_indicator: ^4.2.3
+  google_fonts: ^6.2.1
+  cupertino_icons: ^1.0.8
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^4.0.0
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/images/cardio.jpg
+    - assets/images/fatburn2.jpg
+    - assets/images/squat.jpg
+    - assets/images/yoga.jpg
+    - assets/images/core.webp
+    - assets/images/hiit_workout.jpg
+    - assets/images/leg_workout.webp
+    - assets/images/exercise.jpg
+    - assets/images/food/breakfast.jpg
+    - assets/images/food/lunch.webp
+    - assets/images/food/dinner.webp
+    - assets/images/food/snacks.webp
